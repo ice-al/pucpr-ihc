@@ -8,6 +8,12 @@ Fase 1 do projeto: definição do problema e da proposta de valor com a técnica
 
 - [somativa-1-storytelling](somativa-1-storytelling)
 
+## Atividade Somativa 2: requisitos e telas
+
+Requisitos funcionais e não funcionais do aplicativo e telas de interface (tela inicial, busca e filtros de restaurantes, detalhes de pratos com alergênicos e carrinho).
+
+- [somativa-2-requisitos-e-telas](somativa-2-requisitos-e-telas)
+
 ## Observação sobre os dados
 
 Este repositório reúne entregas acadêmicas. Antes de publicar, credenciais e dados pessoais foram removidos ou trocados por valores de exemplo, e nomes de colegas de trabalhos em grupo foram omitidos por privacidade.
